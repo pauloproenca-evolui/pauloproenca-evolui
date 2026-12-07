@@ -1,0 +1,60 @@
+name: Atualizar cobrinha do perfil
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 9 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: atualizar-cobrinha
+  cancel-in-progress: false
+
+jobs:
+  snake:
+    if: github.repository == 'pauloproenca-evolui/pauloproenca-evolui'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Obter arquivos do perfil
+        uses: actions/checkout@v4
+
+      - name: Gerar calendário animado
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: pauloproenca-evolui
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            assets/github-snake.svg?color_snake=#7C3AED
+            assets/github-snake-dark.svg?palette=github-dark&color_snake=#A78BFA
+
+      - name: Validar SVGs e respeitar movimento reduzido
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+
+          style = '<style>@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>'
+          for name in ('github-snake.svg', 'github-snake-dark.svg'):
+              path = Path('assets') / name
+              svg = path.read_text(encoding='utf-8')
+              root = ET.fromstring(svg)
+              if root.tag != '{http://www.w3.org/2000/svg}svg' or 'viewBox' not in root.attrib:
+                  raise ValueError(f'SVG inválido: {name}')
+              if '@keyframes' not in svg and '<animate' not in svg:
+                  raise ValueError(f'Animação ausente: {name}')
+              updated = svg.replace('</svg>', style + '</svg>')
+              ET.fromstring(updated)
+              path.write_text(updated, encoding='utf-8')
+          PY
+
+      - name: Salvar somente as animações
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: Atualiza animação das contribuições
+          commit_author: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
+          file_pattern: assets/github-snake.svg assets/github-snake-dark.svg
