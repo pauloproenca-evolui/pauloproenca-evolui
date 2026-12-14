@@ -1,6 +1,6 @@
 <div align="center">
   <img src="./assets/cabecalho.svg" width="100%" alt="Paulo Proença — Desenvolvedor de software" />
-  <img src="./assets/apresentacao.svg" width="600" alt="Java, Frontend e SQL. Da interface aos dados." />
+  <img src="./assets/apresentacao.svg" width="600" alt="Desenvolvedor Full Stack. Da interface aos dados." />
 </div>
 
 <br />
@@ -23,11 +23,14 @@ Atualmente, faço parte da **Evolui Tecnologia**, trabalhando com aplicações J
 <br />
 
 <p align="center">
-  <img src="./assets/logos/java.svg" width="44" height="44" alt="Java" title="Java" /> &nbsp;&nbsp;
+  <img src="./assets/logos/html5.svg" width="44" height="44" alt="HTML" title="HTML" /> &nbsp;&nbsp;
+  <img src="./assets/logos/css3.svg" width="44" height="44" alt="CSS" title="CSS" /> &nbsp;&nbsp;
   <img src="./assets/logos/typescript.svg" width="44" height="44" alt="TypeScript" title="TypeScript" /> &nbsp;&nbsp;
   <img src="./assets/logos/react.svg" width="44" height="44" alt="React" title="React" /> &nbsp;&nbsp;
-  <img src="./assets/logos/html5.svg" width="44" height="44" alt="HTML" title="HTML" /> &nbsp;&nbsp;
-  <img src="./assets/logos/css3.svg" width="44" height="44" alt="CSS" title="CSS" />
+  <img src="./assets/logos/angular.svg" width="44" height="44" alt="Angular" title="Angular" /> &nbsp;&nbsp;
+  <img src="./assets/logos/java.svg" width="44" height="44" alt="Java" title="Java" /> &nbsp;&nbsp;
+  <img src="./assets/logos/springboot.svg" width="44" height="44" alt="Spring Boot" title="Spring Boot" /> &nbsp;&nbsp;
+  <img src="./assets/logos/linux.svg" width="44" height="44" alt="Linux" title="Linux" />
   <br /><br />
   <img src="./assets/logos/postgresql.svg" width="44" height="44" alt="PostgreSQL" title="PostgreSQL" /> &nbsp;&nbsp;&nbsp;
   <img src="./assets/logos/oracle.svg" width="62" height="44" alt="Oracle" title="Oracle" /> &nbsp;&nbsp;&nbsp;
@@ -44,13 +47,6 @@ Atualmente, faço parte da **Evolui Tecnologia**, trabalhando com aplicações J
 
 <br />
 
-<details>
-<summary>Contexto técnico dos projetos em que atuo</summary>
-
-O ambiente dos projetos inclui **Java**, **Angular** e **Luthier**, com **Maven** na organização e construção das aplicações Java.
-
-</details>
-
 ## Contato
 
 <p align="center">
@@ -59,9 +55,11 @@ O ambiente dos projetos inclui **Java**, **Angular** e **Luthier**, com **Maven*
   <br /><br />
   <sub>Celular</sub><br />
   <a href="tel:+5516997718042">+55 (16) 99771-8042</a>
+  <br /><br />
+  <sub>LinkedIn</sub><br />
+  <a href="https://www.linkedin.com/in/paulo-ricardo-proen%C3%A7a">linkedin.com/in/paulo-ricardo-proença</a>
 </p>
 
-<!-- LinkedIn: adicione aqui o link real quando estiver disponível. -->
 
 <br />
 
